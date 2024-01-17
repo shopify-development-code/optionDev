@@ -5,12 +5,12 @@
   "license": "UNLICENSED",
   "scripts": {
     "shopify": "shopify",
-    "build": "shopify app build",
-    "dev": "shopify app dev",
+    "build": "node init && shopify app build",
+    "dev": "node init && shopify app dev",
     "info": "shopify app info",
     "generate": "shopify app generate",
     "deploy": "shopify app deploy",
-    "start": "node web/index.js"
+    "start": "node init && node web/index.js"
   },
   "dependencies": {
     "@shopify/app": "^3.53.0",

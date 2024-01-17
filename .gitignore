@@ -1,6 +1,4 @@
 # Environment Configuration
-.env
-.env.*
 
 # Dependency directory
 node_modules
@@ -25,9 +23,9 @@ dist/
 extensions/*/build
 
 .gitignore
-package.json
 shopify.web.toml
 shopify.app.toml
 
 # Node library SQLite database
 web/database.sqlite
+config.bat
